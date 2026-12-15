@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio cá nhân - Ngọc Linh</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f6f0ff;
+    color: #554d69;
+    line-height: 1.7;
+}
+
+header {
+    min-height: 440px;
+    padding: 65px 20px;
+    text-align: center;
+    color: white;
+    background:
+    linear-gradient(120deg, #8177b9bb, #d89bc7bb),
+    url("https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=1400")
+    center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header h1 {
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 12px;
+    font-size: 17px;
+}
+
+.music-symbol {
+    font-size: 38px;
+    animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+    50% { transform: translateY(-10px); }
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #fffaffee;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 15px #dcd2eb;
+}
+
+nav a {
+    text-decoration: none;
+    color: #8274aa;
+    font-weight: bold;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d38eb9;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 25px 18px;
+}
+
+section {
+    background: white;
+    margin: 25px 0;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px #dcd2eb88;
+}
+
+h2 {
+    color: #9482bd;
+    margin-bottom: 18px;
+    border-bottom: 2px dashed #e5d4f1;
+    padding-bottom: 8px;
+}
+
+.profile {
+    text-align: center;
+}
+
+.avatar {
+    width: 175px;
+    height: 175px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #e5c9ed;
+    box-shadow: 0 5px 20px #c6b2e8;
+}
+
+.info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.info div {
+    background: #f6f1ff;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.photo-card {
+    overflow: hidden;
+    border-radius: 20px;
+    background: #f5efff;
+    box-shadow: 0 5px 15px #d8c9e8;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+    transition: transform .4s;
+}
+
+.photo-card:hover img {
+    transform: scale(1.08);
+}
+
+.photo-card p {
+    padding: 12px;
+    text-align: center;
+    color: #8975b2;
+    font-weight: bold;
+}
+
+.skills span {
+    display: inline-block;
+    padding: 9px 16px;
+    margin: 5px;
+    border-radius: 25px;
+    background: #f0e8ff;
+    color: #8975b2;
+}
+
+.music {
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #7771a8, #b78ebc, #dfa9c9);
+    padding: 45px 25px;
+}
+
+.music h2 {
+    color: white;
+    border-color: #ffffff77;
+}
+
+.music-cover {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 22px;
+    margin: 20px auto;
+    box-shadow: 0 10px 30px #44375d66;
+    display: block;
+    transition: .4s;
+}
+
+.music-cover:hover {
+    transform: rotate(3deg) scale(1.04);
+}
+
+.music h3 {
+    font-size: 27px;
+}
+
+.music a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 30px;
+    border-radius: 30px;
+    background: white;
+    color: #8272a8;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.music a:hover {
+    transform: scale(1.06);
+    background: #f9e7f4;
+}
+
+.dream-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-top: 18px;
+}
+
+button {
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    color: white;
+    background: #a895cc;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #d69bc6;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #8274aa;
+    background: #e8def7;
+}
+
+@media(max-width:600px) {
+    header h1 { font-size: 29px; }
+    nav a { display: inline-block; margin: 5px; }
+    section { padding: 22px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="music-symbol">♫ ♪ ♡</div>
+    <h1>THẾ GIỚI NHỎ CỦA MÌNH</h1>
+    <p>Chào mừng bạn đến với không gian của mình ✨</p>
+    <p>Nguyễn Ngọc Hoàng Linh</p>
+</header>
+
+<nav>
+    <a href="#about">Giới thiệu</a>
+    <a href="#study">Học tập</a>
+    <a href="#hobby">Sở thích</a>
+    <a href="#skills">Kỹ năng</a>
+    <a href="#dream">Ước mơ</a>
+    <a href="#music">Âm nhạc</a>
+</nav>
+
+<div class="container">
+
+<!-- GIỚI THIỆU -->
+<section class="profile" id="about">
+    <img class="avatar"
+    src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=500"
+    alt="Ảnh đại diện">
+
+    <h2>♡ GIỚI THIỆU BẢN THÂN ♡</h2>
+
+    <p>Xin chào! Mình là <strong>Nguyễn Ngọc Hoàng Linh</strong>.</p>
+    <p>Mình là một người yêu thích âm nhạc, sự sáng tạo và luôn muốn khám phá những điều mới mẻ trong cuộc sống.</p>
+
+    <div class="info">
+        <div>🎀 <b>Họ và tên</b><br>Nguyễn Ngọc Hoàng Linh</div>
+        <div>📍 <b>Quê quán</b><br>Khánh Hòa</div>
+        <div>📚 <b>Môn học yêu thích</b><br>Hóa học</div>
+        <div>💌 <b>Email</b><br>lengochoanglinh@gmail.com</div>
+    </div>
+</section>
+
+<!-- HỌC TẬP -->
+<section id="study">
+    <h2>✧ HÀNH TRÌNH HỌC TẬP ✧</h2>
+    <p>Mình luôn cố gắng học tập, trau dồi kiến thức và hoàn thiện bản thân mỗi ngày.</p>
+    <ul>
+        <li>Chủ động trong học tập.</li>
+        <li>Tích cực tham gia hoạt động trên lớp.</li>
+        <li>Rèn luyện khả năng tự học.</li>
+        <li>Không ngừng cố gắng để đạt mục tiêu.</li>
+    </ul>
+
+    <div class="photo-grid">
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=700" alt="Thư viện">
+            <p>📚 Góc đọc sách</p>
+        </div>
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=700" alt="Góc học tập">
+            <p>✏️ Giờ học của mình</p>
+        </div>
+    </div>
+</section>
+
+<!-- SỞ THÍCH -->
+<section id="hobby">
+    <h2>✧ SỞ THÍCH CỦA MÌNH ✧</h2>
+    <p>Những hình ảnh nhỏ lưu giữ sở thích và những khoảnh khắc mình yêu thích ♡</p>
+
+    <div class="photo-grid">
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=700" alt="Âm nhạc">
+            <p>🎧 Nghe nhạc</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=700" alt="Hoa">
+            <p>🌷 Yêu hoa</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700" alt="Thiên nhiên">
+            <p>🌿 Khám phá thiên nhiên</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=700" alt="Biển">
+            <p>🌊 Ngắm biển</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=700" alt="Sách">
+            <p>📖 Đọc sách</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=700" alt="Khoảnh khắc">
+            <p>📷 Chụp ảnh</p>
+        </div>
+    </div>
+</section>
+
+<!-- KỸ NĂNG -->
+<section id="skills">
+    <h2>✧ SỞ TRƯỜNG VÀ KỸ NĂNG ✧</h2>
+
+    <div class="skills">
+        <span>Giao tiếp</span>
+        <span>Làm việc nhóm</span>
+        <span>Tự học</span>
+        <span>Sáng tạo</span>
+        <span>Tin học</span>
+        <span>Lắng nghe</span>
+    </div>
+
+    <p style="margin-top:15px">
+        Mình đang cố gắng cải thiện sự tự tin, khả năng thuyết trình và quản lý thời gian.
+    </p>
+</section>
+
+<!-- HOẠT ĐỘNG -->
+<section>
+    <h2>✧ HOẠT ĐỘNG VÀ TRẢI NGHIỆM ✧</h2>
+    <p>Tham gia hoạt động tập thể, hợp tác cùng bạn bè và tích lũy thêm nhiều trải nghiệm trong học tập.</p>
+
+    <div class="photo-grid">
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=700" alt="Hoạt động nhóm">
+            <p>♡ Làm việc nhóm</p>
+        </div>
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=700" alt="Hoạt động học tập">
+            <p>♡ Hoạt động tập thể</p>
+        </div>
+    </div>
+</section>
+
+<!-- ƯỚC MƠ -->
+<section id="dream">
+    <h2>✧ ƯỚC MƠ TƯƠNG LAI ✧</h2>
+    <p>Ước mơ của mình là trở thành một <strong>giáo viên</strong>.</p>
+    <p>Mình mong muốn được truyền đạt kiến thức, chia sẻ những điều bổ ích và góp phần giúp học sinh phát triển tốt hơn.</p>
+
+    <img class="dream-image"
+    src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1000"
+    alt="Lớp học">
+
+    <p style="text-align:center; margin-top:10px">
+        🍎 Không ngừng học hỏi, không ngừng ước mơ.
+    </p>
+</section>
+
+<!-- ÂM NHẠC -->
+<section class="music" id="music">
+    <div class="music-symbol">♫ ♡ ♪</div>
+    <h2>GÓC ÂM NHẠC CỦA MÌNH</h2>
+
+    <img class="music-cover"
+    src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=600"
+    alt="Không gian âm nhạc">
+
+    <h3>TÌM EM</h3>
+    <p>Một bài hát, một giai điệu và những cảm xúc riêng.</p>
+    <p>🎧 Bài hát mình yêu thích</p>
+
+    <a href="https://hngle.lnk.to/TimEm"
+    target="_blank"
+    rel="noopener noreferrer">
+        ♡ NGHE NHẠC TẠI ĐÂY ♡
+    </a>
+</section>
+
+<!-- LỜI NHẮN -->
+<section>
+    <h2>✧ ĐÔI LỜI NHẮN GỬI ✧</h2>
+    <p>Cảm ơn bạn đã ghé thăm thế giới nhỏ của mình. Mong rằng chúng ta luôn giữ được những ước mơ và niềm vui trên hành trình trưởng thành. ♡</p>
+
+    <button onclick="showMessage()">Nhấn vào đây ✨</button>
+    <p id="message" style="margin-top:12px"></p>
+</section>
+
+</div>
+
+<footer>
+    <p>Được thực hiện bởi Nguyễn Ngọc Hoàng Linh ♡</p>
+    <p>© 2026 | Portfolio cá nhân</p>
+</footer>
+
+<script>
+function showMessage() {
+    document.getElementById("message").innerHTML =
+    "Hãy luôn theo đuổi ước mơ và tỏa sáng theo cách của riêng mình! ♡";
+}
+</script>
+
+</body>
+</html>
